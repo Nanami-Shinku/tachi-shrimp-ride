@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "clips": [
+    {
+      "id": "main",
+      "title": "太刀虾海边蹬单车",
+      "audio": "ride.m4a",
+      "frames": 360,
+      "stills": [104, 161, 207, 219, 296, 326]
+    },
+    {
+      "id": "bonus",
+      "title": "全力蹬",
+      "audio": "boost.m4a",
+      "frames": 202,
+      "stills": [115, 169]
+    }
+  ]
+}
