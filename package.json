@@ -1,0 +1,22 @@
+{
+  "name": "tachi-shrimp-ride",
+  "version": "1.0.0",
+  "private": true,
+  "description": "太刀虾海边蹬单车 · 可离线运行的 Three.js 互动骑行动画",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.cjs",
+    "build": "node scripts/pack.cjs",
+    "test": "node --test tests/project.test.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "format": "prettier --write index.html \"src/*.{js,css}\" \"scripts/*.cjs\" \"tests/*.cjs\" \"tools/**/*.{cjs,js}\"",
+    "check": "npm run build && npm test && npm run test:browser"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "prettier": "3.10.2"
+  }
+}

@@ -1,0 +1,30 @@
+# Generated exports and local preview servers
+/dist/
+/build/
+/node_modules/
+/playwright-report/
+/test-results/
+*.log
+*.blend[0-9]*
+*.blend
+*.mp4
+*.7z
+*.zip
+
+# Custom music, recordings and environment settings stay local
+/local/
+.env
+.env.*
+*.m4a
+!assets/audio/ride.m4a
+!assets/audio/boost.m4a
+*.wav
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
